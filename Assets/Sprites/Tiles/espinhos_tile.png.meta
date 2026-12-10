@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: beb0ced6bdd7e1f4e9cbe79f0cc8e728
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2989742240122749033
+    second: espinhos_tile_0
+  - first:
+      213: -430643865316268964
+    second: espinhos_tile_1
+  - first:
+      213: -3058192456703093954
+    second: espinhos_tile_2
+  - first:
+      213: 3615817152088774919
+    second: espinhos_tile_3
+  - first:
+      213: -5812149555875276089
+    second: espinhos_tile_4
+  - first:
+      213: 4827162541834079950
+    second: espinhos_tile_5
+  - first:
+      213: -2384979692504898820
+    second: espinhos_tile_6
+  - first:
+      213: 847432292752190260
+    second: espinhos_tile_7
+  - first:
+      213: -5640924571458064294
+    second: espinhos_tile_8
+  - first:
+      213: 3226424981543915954
+    second: espinhos_tile_9
+  - first:
+      213: 474035234523209684
+    second: espinhos_tile_10
+  - first:
+      213: -9144790604387154268
+    second: espinhos_tile_11
+  - first:
+      213: 7412072102744654817
+    second: espinhos_tile_12
+  - first:
+      213: -4850467717839618931
+    second: espinhos_tile_13
+  - first:
+      213: -8440525116978676364
+    second: espinhos_tile_14
+  - first:
+      213: 1381074584030887979
+    second: espinhos_tile_15
+  - first:
+      213: -9049765064341531532
+    second: espinhos_tile_16
+  - first:
+      213: -1454961376233144384
+    second: espinhos_tile_17
+  - first:
+      213: -2025010656459412875
+    second: espinhos_tile_18
+  - first:
+      213: 3550717679843981346
+    second: espinhos_tile_19
+  - first:
+      213: 8580690406857705344
+    second: espinhos_tile_20
+  - first:
+      213: 1629010440673057148
+    second: espinhos_tile_21
+  - first:
+      213: -4084843705985744657
+    second: espinhos_tile_22
+  - first:
+      213: 2600567382247587285
+    second: espinhos_tile_23
+  - first:
+      213: -7101285619806909090
+    second: espinhos_tile_24
+  - first:
+      213: -6886606876924406226
+    second: espinhos_tile_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: espinhos_tile_0
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 456
+        width: 116
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9604f702ab2bd7920800000000000000
+      internalID: 2989742240122749033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 495
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c546f17afab060af0800000000000000
+      internalID: -430643865316268964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_2
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 458
+        width: 183
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33de63e92e1f85d0800000000000000
+      internalID: -3058192456703093954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_3
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 455
+        width: 140
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709140bda86fd2230800000000000000
+      internalID: 3615817152088774919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_4
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 458
+        width: 139
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca1c94e5c8175fa0800000000000000
+      internalID: -5812149555875276089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_5
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 449
+        width: 220
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece8713a1c68df240800000000000000
+      internalID: 4827162541834079950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_6
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 270
+        width: 101
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2a9b71b99d6eed0800000000000000
+      internalID: -2384979692504898820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_7
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 303
+        width: 164
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b60bc2e2fa2cb00800000000000000
+      internalID: 847432292752190260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_8
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 309
+        width: 157
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5038793df867b1b0800000000000000
+      internalID: -5640924571458064294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_9
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 313
+        width: 122
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b11f572d6096cc20800000000000000
+      internalID: 3226424981543915954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_10
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 311
+        width: 128
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df56c4c88c149600800000000000000
+      internalID: 474035234523209684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_11
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 129
+        width: 138
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a68c20856d271180800000000000000
+      internalID: -9144790604387154268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_12
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 133
+        width: 191
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e38dad7e48fcd660800000000000000
+      internalID: 7412072102744654817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_13
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 169
+        width: 159
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c7bab3f4dafacb0800000000000000
+      internalID: -4850467717839618931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_14
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 184
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d39bc302b3dda80800000000000000
+      internalID: -8440525116978676364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_15
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 182
+        width: 163
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b204b7554009a2310800000000000000
+      internalID: 1381074584030887979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_16
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 175
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474de272f96c86280800000000000000
+      internalID: -9049765064341531532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_17
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 123
+        width: 170
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfb5b74650fecbe0800000000000000
+      internalID: -1454961376233144384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_18
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 167
+        width: 171
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a2b537987b5e3e0800000000000000
+      internalID: -2025010656459412875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_19
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 30
+        width: 66
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228bcc4daeea64130800000000000000
+      internalID: 3550717679843981346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_20
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 27
+        width: 118
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0870b5c667cb41770800000000000000
+      internalID: 8580690406857705344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_21
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 28
+        width: 158
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7958bb6d586b9610800000000000000
+      internalID: 1629010440673057148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_22
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 31
+        width: 82
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0cab5ba48bf47c0800000000000000
+      internalID: -4084843705985744657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_23
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 28
+        width: 83
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ddb5597142171420800000000000000
+      internalID: 2600567382247587285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_24
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 22
+        width: 118
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5dc1de5a5a237d90800000000000000
+      internalID: -7101285619806909090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos_tile_25
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 31
+        width: 75
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e269821488bdd60a0800000000000000
+      internalID: -6886606876924406226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      espinhos_tile_0: 2989742240122749033
+      espinhos_tile_1: -430643865316268964
+      espinhos_tile_10: 474035234523209684
+      espinhos_tile_11: -9144790604387154268
+      espinhos_tile_12: 7412072102744654817
+      espinhos_tile_13: -4850467717839618931
+      espinhos_tile_14: -8440525116978676364
+      espinhos_tile_15: 1381074584030887979
+      espinhos_tile_16: -9049765064341531532
+      espinhos_tile_17: -1454961376233144384
+      espinhos_tile_18: -2025010656459412875
+      espinhos_tile_19: 3550717679843981346
+      espinhos_tile_2: -3058192456703093954
+      espinhos_tile_20: 8580690406857705344
+      espinhos_tile_21: 1629010440673057148
+      espinhos_tile_22: -4084843705985744657
+      espinhos_tile_23: 2600567382247587285
+      espinhos_tile_24: -7101285619806909090
+      espinhos_tile_25: -6886606876924406226
+      espinhos_tile_3: 3615817152088774919
+      espinhos_tile_4: -5812149555875276089
+      espinhos_tile_5: 4827162541834079950
+      espinhos_tile_6: -2384979692504898820
+      espinhos_tile_7: 847432292752190260
+      espinhos_tile_8: -5640924571458064294
+      espinhos_tile_9: 3226424981543915954
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

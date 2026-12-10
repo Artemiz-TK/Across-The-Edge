@@ -1,0 +1,603 @@
+fileFormatVersion: 2
+guid: 363da60b99160d544a5b31f9fc966377
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4010089229335338957
+    second: doppelsprung_0
+  - first:
+      213: 4685609993266974110
+    second: doppelsprung_1
+  - first:
+      213: 3969260926031572879
+    second: doppelsprung_2
+  - first:
+      213: 5535999091209321908
+    second: doppelsprung_3
+  - first:
+      213: -9150894213906641857
+    second: doppelsprung_4
+  - first:
+      213: -2847387865627581289
+    second: doppelsprung_5
+  - first:
+      213: -3927586321022053621
+    second: doppelsprung_6
+  - first:
+      213: -3112458992643638394
+    second: doppelsprung_7
+  - first:
+      213: 5888108996142479855
+    second: doppelsprung_8
+  - first:
+      213: -2575435342664968354
+    second: doppelsprung_9
+  - first:
+      213: -5551984772298334628
+    second: doppelsprung_10
+  - first:
+      213: 3249711436952637396
+    second: doppelsprung_11
+  - first:
+      213: -4466745825969416609
+    second: doppelsprung_12
+  - first:
+      213: -9085977645903089434
+    second: doppelsprung_13
+  - first:
+      213: -1557033745540022888
+    second: doppelsprung_14
+  - first:
+      213: -1792887113806432278
+    second: doppelsprung_15
+  - first:
+      213: -5011889511481728694
+    second: doppelsprung_16
+  - first:
+      213: 195897762194585630
+    second: doppelsprung_17
+  - first:
+      213: 1013045249571598204
+    second: doppelsprung_18
+  - first:
+      213: -5846838131367770405
+    second: doppelsprung_19
+  - first:
+      213: -8164228073797266396
+    second: doppelsprung_20
+  - first:
+      213: -139075251636590323
+    second: doppelsprung_21
+  - first:
+      213: -1865155151147999312
+    second: doppelsprung_22
+  - first:
+      213: -2340441507539080969
+    second: doppelsprung_23
+  - first:
+      213: -5333962464947222164
+    second: doppelsprung_24
+  - first:
+      213: -886074220928115054
+    second: doppelsprung_25
+  - first:
+      213: -7569786696541353679
+    second: doppelsprung_26
+  - first:
+      213: 8835177723972767786
+    second: doppelsprung_27
+  - first:
+      213: 5891248025685700248
+    second: doppelsprung_28
+  - first:
+      213: -2758857982531296455
+    second: doppelsprung_29
+  - first:
+      213: 7880293544159931638
+    second: doppelsprung_30
+  - first:
+      213: -5987116360117629381
+    second: doppelsprung_31
+  - first:
+      213: 2371081502946581229
+    second: doppelsprung_32
+  - first:
+      213: -2625631388213349639
+    second: doppelsprung_33
+  - first:
+      213: 8425361983609057094
+    second: doppelsprung_34
+  - first:
+      213: -8540105712855819024
+    second: doppelsprung_35
+  - first:
+      213: 5396439120776492318
+    second: doppelsprung_36
+  - first:
+      213: 2048574574607694561
+    second: doppelsprung_37
+  - first:
+      213: -1073280185615859211
+    second: doppelsprung_38
+  - first:
+      213: -1907273491602868200
+    second: doppelsprung_39
+  - first:
+      213: -1231874214290005751
+    second: doppelsprung_40
+  - first:
+      213: 7209506892935916798
+    second: doppelsprung_41
+  - first:
+      213: -9035667349416447552
+    second: doppelsprung_42
+  - first:
+      213: -6912268488480322891
+    second: doppelsprung_43
+  - first:
+      213: 2038723184176169817
+    second: doppelsprung_44
+  - first:
+      213: 6104360757411152701
+    second: doppelsprung_45
+  - first:
+      213: -8191200865689781052
+    second: doppelsprung_46
+  - first:
+      213: 4638749733926268421
+    second: doppelsprung_47
+  - first:
+      213: -6958774452388889773
+    second: doppelsprung_48
+  - first:
+      213: -1039525265921681860
+    second: doppelsprung_49
+  - first:
+      213: -2106560886348520171
+    second: doppelsprung_50
+  - first:
+      213: -7509912628548102312
+    second: doppelsprung_51
+  - first:
+      213: 2148158428692081003
+    second: doppelsprung_52
+  - first:
+      213: 6635714794182741398
+    second: doppelsprung_53
+  - first:
+      213: -1566110378805152558
+    second: doppelsprung_54
+  - first:
+      213: 5371612079956075496
+    second: doppelsprung_55
+  - first:
+      213: -3344729173339874284
+    second: doppelsprung_56
+  - first:
+      213: -5039364024719320279
+    second: doppelsprung_57
+  - first:
+      213: 5634568165414881007
+    second: doppelsprung_58
+  - first:
+      213: 540480561971725757
+    second: doppelsprung_59
+  - first:
+      213: -1347271678389825307
+    second: doppelsprung_60
+  - first:
+      213: 6466884603327298278
+    second: doppelsprung_61
+  - first:
+      213: 3583324703556091311
+    second: doppelsprung_62
+  - first:
+      213: 3017584913265376508
+    second: doppelsprung_63
+  - first:
+      213: -5757292712467824165
+    second: doppelsprung_64
+  - first:
+      213: -247043525983170082
+    second: doppelsprung_65
+  - first:
+      213: -6952427244801163490
+    second: doppelsprung_66
+  - first:
+      213: 2747086944805754450
+    second: doppelsprung_67
+  - first:
+      213: -3441483275571923467
+    second: doppelsprung_68
+  - first:
+      213: 6297812861362406512
+    second: doppelsprung_69
+  - first:
+      213: 3107232207137158564
+    second: doppelsprung_70
+  - first:
+      213: -8245420462991971388
+    second: doppelsprung_71
+  - first:
+      213: 3516048619113798237
+    second: doppelsprung_72
+  - first:
+      213: -4431266795911440827
+    second: doppelsprung_73
+  - first:
+      213: 1444839524579393236
+    second: doppelsprung_74
+  - first:
+      213: -7376042325608235486
+    second: doppelsprung_75
+  - first:
+      213: -5999025921785539264
+    second: doppelsprung_76
+  - first:
+      213: -2159866829786643823
+    second: doppelsprung_77
+  - first:
+      213: 8472330920380542422
+    second: doppelsprung_78
+  - first:
+      213: -1488371635399933751
+    second: doppelsprung_79
+  - first:
+      213: -804189963383142517
+    second: doppelsprung_80
+  - first:
+      213: -15187974820675456
+    second: doppelsprung_81
+  - first:
+      213: -8954801198513864312
+    second: doppelsprung_82
+  - first:
+      213: -3483671947564327380
+    second: doppelsprung_83
+  - first:
+      213: -7105558902183159325
+    second: doppelsprung_84
+  - first:
+      213: -1418817564780940565
+    second: doppelsprung_85
+  - first:
+      213: 4651875888916594451
+    second: doppelsprung_86
+  - first:
+      213: 1661323584417706747
+    second: doppelsprung_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 205
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: doppelsprung_18
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 715
+        width: 305
+        height: 371
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fac12894f0f0e00800000000000000
+      internalID: 1013045249571598204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doppelsprung_25
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 653
+        width: 439
+        height: 377
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 1, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ed2f0d03804b3f0800000000000000
+      internalID: -886074220928115054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doppelsprung_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 616
+        width: 380
+        height: 366
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139cc2f1b17b2f690800000000000000
+      internalID: -7569786696541353679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doppelsprung_68
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 135
+        width: 414
+        height: 367
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f57613d1356d30d0800000000000000
+      internalID: -3441483275571923467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doppelsprung_69
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 146
+        width: 279
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074846f1e63566750800000000000000
+      internalID: 6297812861362406512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doppelsprung_71
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 132
+        width: 250
+        height: 354
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb60a766c1629d80800000000000000
+      internalID: -8245420462991971388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: efb93f9e3a63c1046b75e370f23176a4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      doppelsprung_0: -4010089229335338957
+      doppelsprung_1: 4685609993266974110
+      doppelsprung_10: -5551984772298334628
+      doppelsprung_11: 3249711436952637396
+      doppelsprung_12: -4466745825969416609
+      doppelsprung_13: -9085977645903089434
+      doppelsprung_14: -1557033745540022888
+      doppelsprung_15: -1792887113806432278
+      doppelsprung_16: -5011889511481728694
+      doppelsprung_17: 195897762194585630
+      doppelsprung_18: 1013045249571598204
+      doppelsprung_19: -5846838131367770405
+      doppelsprung_2: 3969260926031572879
+      doppelsprung_20: -8164228073797266396
+      doppelsprung_21: -139075251636590323
+      doppelsprung_22: -1865155151147999312
+      doppelsprung_23: -2340441507539080969
+      doppelsprung_24: -5333962464947222164
+      doppelsprung_25: -886074220928115054
+      doppelsprung_26: -7569786696541353679
+      doppelsprung_27: 8835177723972767786
+      doppelsprung_28: 5891248025685700248
+      doppelsprung_29: -2758857982531296455
+      doppelsprung_3: 5535999091209321908
+      doppelsprung_30: 7880293544159931638
+      doppelsprung_31: -5987116360117629381
+      doppelsprung_32: 2371081502946581229
+      doppelsprung_33: -2625631388213349639
+      doppelsprung_34: 8425361983609057094
+      doppelsprung_35: -8540105712855819024
+      doppelsprung_36: 5396439120776492318
+      doppelsprung_37: 2048574574607694561
+      doppelsprung_38: -1073280185615859211
+      doppelsprung_39: -1907273491602868200
+      doppelsprung_4: -9150894213906641857
+      doppelsprung_40: -1231874214290005751
+      doppelsprung_41: 7209506892935916798
+      doppelsprung_42: -9035667349416447552
+      doppelsprung_43: -6912268488480322891
+      doppelsprung_44: 2038723184176169817
+      doppelsprung_45: 6104360757411152701
+      doppelsprung_46: -8191200865689781052
+      doppelsprung_47: 4638749733926268421
+      doppelsprung_48: -6958774452388889773
+      doppelsprung_49: -1039525265921681860
+      doppelsprung_5: -2847387865627581289
+      doppelsprung_50: -2106560886348520171
+      doppelsprung_51: -7509912628548102312
+      doppelsprung_52: 2148158428692081003
+      doppelsprung_53: 6635714794182741398
+      doppelsprung_54: -1566110378805152558
+      doppelsprung_55: 5371612079956075496
+      doppelsprung_56: -3344729173339874284
+      doppelsprung_57: -5039364024719320279
+      doppelsprung_58: 5634568165414881007
+      doppelsprung_59: 540480561971725757
+      doppelsprung_6: -3927586321022053621
+      doppelsprung_60: -1347271678389825307
+      doppelsprung_61: 6466884603327298278
+      doppelsprung_62: 3583324703556091311
+      doppelsprung_63: 3017584913265376508
+      doppelsprung_64: -5757292712467824165
+      doppelsprung_65: -247043525983170082
+      doppelsprung_66: -6952427244801163490
+      doppelsprung_67: 2747086944805754450
+      doppelsprung_68: -3441483275571923467
+      doppelsprung_69: 6297812861362406512
+      doppelsprung_7: -3112458992643638394
+      doppelsprung_70: 3107232207137158564
+      doppelsprung_71: -8245420462991971388
+      doppelsprung_72: 3516048619113798237
+      doppelsprung_73: -4431266795911440827
+      doppelsprung_74: 1444839524579393236
+      doppelsprung_75: -7376042325608235486
+      doppelsprung_76: -5999025921785539264
+      doppelsprung_77: -2159866829786643823
+      doppelsprung_78: 8472330920380542422
+      doppelsprung_79: -1488371635399933751
+      doppelsprung_8: 5888108996142479855
+      doppelsprung_80: -804189963383142517
+      doppelsprung_81: -15187974820675456
+      doppelsprung_82: -8954801198513864312
+      doppelsprung_83: -3483671947564327380
+      doppelsprung_84: -7105558902183159325
+      doppelsprung_85: -1418817564780940565
+      doppelsprung_86: 4651875888916594451
+      doppelsprung_87: 1661323584417706747
+      doppelsprung_9: -2575435342664968354
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ground
+  - NotEscalable
+  - Escalable
+  - MainMenu
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - Jumpable
+  - Escalable
+  - NotEscalable
+  - Plataform
+  - Obstacle
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Obstacle&Collidable
+    uniqueID: 2865887427
+    locked: 0
+  - name: Particles
+    uniqueID: 3149185017
+    locked: 0
+  - name: Player
+    uniqueID: 2061636107
+    locked: 0
+  - name: Decoration
+    uniqueID: 826378451
+    locked: 0
+  - name: UI
+    uniqueID: 3315789299
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - UI
+  - Obstacle&Collidable
+  - Particle
+  - Player
+  - Decoration
