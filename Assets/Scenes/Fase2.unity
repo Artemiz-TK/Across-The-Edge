@@ -169,7 +169,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2311619155260402183, guid: ba8ffb492bbdf5b4e87d04c10af5113d, type: 3}
       propertyPath: m_UseDebugs
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2311619155260402183, guid: ba8ffb492bbdf5b4e87d04c10af5113d, type: 3}
       propertyPath: m_TargetSceneName
