@@ -252,10 +252,15 @@ namespace AcrossTheEdge.Dialogue
 
         public bool RegisterDialogue(string dialogueId)
         {
-            Debug.Log($"[PROGRESS] RegisterDialogue('{dialogueId}') — " +
-                      $"já existia? {m_CompletedDialogues.Contains(dialogueId)} — " +
-                      $"total antes: {m_CompletedDialogues.Count} — " +
-                      $"IDs atuais: [{string.Join(", ", m_CompletedDialogues)}]", this);
+            if (m_UseDebugs)
+            {
+
+                Debug.Log($"[PROGRESS] RegisterDialogue('{dialogueId}') — " +
+                          $"já existia? {m_CompletedDialogues.Contains(dialogueId)} — " +
+                          $"total antes: {m_CompletedDialogues.Count} — " +
+                          $"IDs atuais: [{string.Join(", ", m_CompletedDialogues)}]", this);
+            }
+
             if (string.IsNullOrWhiteSpace(dialogueId))
             {
                 Debug.LogWarning(
