@@ -887,7 +887,7 @@ sequenceDiagram
 
 ## Como Executar
 
-1. [Clone o projeto](https://github.com/Artemiz-TK/Across-The-Edge.git)
+1. [Clone o projeto](#clonar-repo)
 2. Adicione o projeto à Unity
 3. Com o projeto aberto, vá em Assets > Scenes > Boot
 4. Selecione a cena Boot e dê play na mesma
