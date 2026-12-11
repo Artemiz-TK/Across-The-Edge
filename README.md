@@ -17,7 +17,15 @@
 | Áudio | `AudioMixer` + Pooling + Crossfade |
 | UI/Transições | `CanvasGroup` fade async + Scene additive loading |
 
----
+
+## Clonar repo
+```bash
+git clone --depth=1 https://github.com/Artemiz-TK/Across-The-Edge.git ~/Across-The-Edge
+cd ~/Across-The-Edge
+# abra o Unity Hub e adicione o projeto pelo disco.
+# se você fizer esse passo a passo, possivelmente
+# vai estar na home do seu PC.
+```
 
 ## Arquitetura em Camadas
 
