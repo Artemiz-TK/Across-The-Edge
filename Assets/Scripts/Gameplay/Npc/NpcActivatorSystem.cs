@@ -309,8 +309,10 @@ public class NpcActivatorSystem : MonoBehaviour
             );
         }
 
-        Debug.Log($"[ACTIVATOR: {name}] Requerido='{m_RequiredDialogueId}' " +
-                  $"Concluído={completed} ", this);
+        if (m_UseDebugs)
+        {
+            Debug.Log($"[ACTIVATOR: {name}] Requerido='{m_RequiredDialogueId}' Concluído={completed} ", this);
+        }
 
         return completed;
     }
