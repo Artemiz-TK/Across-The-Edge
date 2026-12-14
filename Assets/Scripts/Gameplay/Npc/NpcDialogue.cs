@@ -52,6 +52,12 @@ public class NpcDialogue : MonoBehaviour
     [SerializeField, Min(0.01f)]
     private float m_PromptFadeDuration = 0.2f;
 
+    [SerializeField, Min(0f), Tooltip(
+         "Intervalo mínimo entre o encerramento de um diálogo " +
+         "e uma nova interação com qualquer NPC."
+     )]
+    private float m_InteractionCooldown = 0.25f;
+
     [SerializeField, Tooltip("Se ativo, só vai mostrar o dialogo 1 vez. " +
                              "Na proxima vez que for dialogar com o Npc, " +
                              "vai mostrar sempre a última mensagem.")]
@@ -60,12 +66,17 @@ public class NpcDialogue : MonoBehaviour
     [Header("Audio Settings")]
     [SerializeField] private bool m_UseAudioMusic;
 
+    private static bool s_IsAnyNpcDialogueInProgress;
+
+    private static float s_NextAllowedInteractionTime;
+
     private readonly HashSet<Collider2D> m_PlayerColliders = new();
 
     private PlayerImpactController m_PlayerInRange;
     private PlayerImpactController m_DialoguePlayer;
 
     private bool m_IsDialogueInProgress;
+    private bool m_HoldsDialogueLock;
 
     private bool m_PromptIsVisible;
     private bool m_PromptTargetVisible;
@@ -276,14 +287,52 @@ public class NpcDialogue : MonoBehaviour
             AudioManager.Singleton?.StopMusic();
     }
 
+    private bool TryAcquireDialogueLock()
+    {
+        // Outro NPC já está executando um diálogo.
+        if (s_IsAnyNpcDialogueInProgress)
+            return false;
+
+        // Ainda estamos dentro do intervalo de segurança.
+        if (Time.unscaledTime < s_NextAllowedInteractionTime)
+            return false;
+
+        // Adquire a trava global.
+        s_IsAnyNpcDialogueInProgress = true;
+        m_HoldsDialogueLock = true;
+
+        return true;
+    }
+
+    private void ReleaseDialogueLock(bool applyCooldown = true)
+    {
+        // Impede que uma instância libere uma trava que não adquiriu.
+        if (!m_HoldsDialogueLock)
+            return;
+
+        m_HoldsDialogueLock = false;
+        s_IsAnyNpcDialogueInProgress = false;
+
+        // Aplica o intervalo após o encerramento do diálogo.
+        if (applyCooldown)
+        {
+            s_NextAllowedInteractionTime =
+                Time.unscaledTime + Mathf.Max(0f, m_InteractionCooldown);
+        }
+    }
+
     private void HandleInteraction(InputAction.CallbackContext context)
     {
         if (m_IsDialogueInProgress)
         {
             if (m_InteractionPrompt.alpha != 0f)
             {
-                _ = m_InteractionPrompt.FadeOutAsync(m_PromptFadeDuration, TimeState.DeltaTime);
+                _ = m_InteractionPrompt.FadeOutAsync(
+                    m_PromptFadeDuration,
+                    TimeState.DeltaTime
+                );
             }
+
             return;
         }
 
@@ -294,7 +343,8 @@ public class NpcDialogue : MonoBehaviour
             { IsWallJumping: true })
             return;
 
-        if (m_PlayerInRange == null) return;
+        if (m_PlayerInRange == null)
+            return;
 
         if (m_UseFirstTimeInteract)
         {
@@ -316,7 +366,6 @@ public class NpcDialogue : MonoBehaviour
         }
 
         _ = StartDialogueAsync();
-        if (m_UseFirstTimeInteract) m_FirstTimeInteracting = false;
     }
 
     private async Awaitable StartDialogueAsync()
@@ -324,34 +373,52 @@ public class NpcDialogue : MonoBehaviour
         if (m_IsDialogueInProgress || m_PlayerInRange == null)
             return;
 
-        if (!TryBuildDialogueSequence(
-                out DialogueContext[] dialogueSequence))
-        {
-            Debug.LogWarning(
-                "NpcDialogue: não foi possível montar a sequência de diálogo.",
-                this
-            );
-
+        // Tenta adquirir a trava antes de montar a sequência.
+        // Somente um NPC poderá prosseguir.
+        if (!TryAcquireDialogueLock())
             return;
-        }
 
-        PlayerImpactController player = m_PlayerInRange;
-
-        m_IsDialogueInProgress = true;
-        m_DialoguePlayer = player;
-
-        m_PreviousDialogueInputLock = player.AreInputsLocked;
-        player.AreInputsLocked = true;
-
+        bool dialogueStarted = false;
         bool completedSuccessfully = false;
 
         try
         {
+            if (!TryBuildDialogueSequence(
+                    out DialogueContext[] dialogueSequence))
+            {
+                Debug.LogWarning(
+                    "NpcDialogue: não foi possível montar a sequência de diálogo.",
+                    this
+                );
+
+                return;
+            }
+
+            PlayerImpactController player = m_PlayerInRange;
+
+            if (player == null)
+                return;
+
+            m_DialoguePlayer = player;
+
+            m_PreviousDialogueInputLock = player.AreInputsLocked;
+
+            dialogueStarted = true;
+
+            m_IsDialogueInProgress = true;
+
+            player.AreInputsLocked = true;
+
+            // Só registra a primeira interação quando o diálogo
+            // realmente conseguiu iniciar.
+            if (m_UseFirstTimeInteract)
+                m_FirstTimeInteracting = false;
+
             await CallbackTrigger.StartDialogueWithPlayer(
                 dialogueSequence
             );
 
-            // Só registra quando a sequência de diálogo retorna normalmente.
+            // A sequência terminou normalmente.
             completedSuccessfully = true;
         }
         catch (Exception exception)
@@ -360,46 +427,56 @@ public class NpcDialogue : MonoBehaviour
         }
         finally
         {
-            bool shouldRegisterDialogue =
-                completedSuccessfully &&
-                !string.IsNullOrWhiteSpace(m_ProgressId);
-
-            // Guarda a referência antes de limpar o estado.
-            PlayerImpactController dialoguePlayer = m_DialoguePlayer;
-
-            m_DialoguePlayer = null;
-
-            // 1. Restaura o estado anterior dos controles.
-            if (dialoguePlayer != null)
+            try
             {
-                dialoguePlayer.AreInputsLocked =
-                    m_PreviousDialogueInputLock;
+                if (dialogueStarted)
+                {
+                    bool shouldRegisterDialogue =
+                        completedSuccessfully &&
+                        !string.IsNullOrWhiteSpace(m_ProgressId);
+
+                    // Guarda a referência antes de limpar o estado.
+                    PlayerImpactController dialoguePlayer = m_DialoguePlayer;
+
+                    m_DialoguePlayer = null;
+
+                    // Restaura o estado anterior dos controles.
+                    if (dialoguePlayer != null)
+                    {
+                        dialoguePlayer.AreInputsLocked =
+                            m_PreviousDialogueInputLock;
+                    }
+
+                    m_PreviousDialogueInputLock = false;
+
+                    // Encerra oficialmente o diálogo.
+                    m_IsDialogueInProgress = false;
+
+                    // Registra o progresso somente após o encerramento.
+                    if (shouldRegisterDialogue)
+                    {
+                        DialogueProgressManager progress =
+                            DialogueProgressManager.Singleton;
+
+                        if (progress != null)
+                        {
+                            progress.RegisterDialogue(m_ProgressId);
+                        }
+                        else
+                        {
+                            Debug.LogWarning(
+                                "NpcDialogue: DialogueProgressManager não encontrado.",
+                                this
+                            );
+                        }
+                    }
+                }
             }
-
-            m_PreviousDialogueInputLock = false;
-
-            // 2. Encerra oficialmente o diálogo.
-            m_IsDialogueInProgress = false;
-
-            // 3. Só agora notifica o progresso global.
-            // Isso permite que a transição comece sem competir
-            // com a rotina de encerramento do diálogo.
-            if (shouldRegisterDialogue)
+            finally
             {
-                DialogueProgressManager progress =
-                    DialogueProgressManager.Singleton;
-
-                if (progress != null)
-                {
-                    progress.RegisterDialogue(m_ProgressId);
-                }
-                else
-                {
-                    Debug.LogWarning(
-                        "NpcDialogue: DialogueProgressManager não encontrado.",
-                        this
-                    );
-                }
+                // Libera a trava mesmo se alguma operação de encerramento
+                // apresentar uma exceção.
+                ReleaseDialogueLock(dialogueStarted);
             }
         }
     }
