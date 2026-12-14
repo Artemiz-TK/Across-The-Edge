@@ -122,7 +122,8 @@ namespace UI
             if (contexts == null || contexts.Count == 0)
                 return;
 
-            m_DialogueCts?.Cancel();
+            if (m_IsDialogueActive || m_DialogueCts != null)
+                return;
 
             var cts = new CancellationTokenSource();
             m_DialogueCts = cts;
